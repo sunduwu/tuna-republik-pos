@@ -451,4 +451,10 @@ patch461 (2026-12-16): Dashboard > Overview: the From ... to ... line and the No
 patch462 (2026-12-16): Dashboard: every other date on the Overview, the Reports tab and their exports shows as mm/dd/yy; months are written out.
 patch463 (2026-12-16): Monthly Sales pop-ups: No. of Order Slip and OS #: labels; order slips are sorted by order slip no.
 patch464 (2026-12-16): Order Slip pop-up: renamed; Edit changes the OS # (managers); Clear data hides slips from every screen and total (Administrator + password), Cleared order slips restores them.
-patch465 (2026-12-18): Design-system colours for readable text: grey tertiary text darker (#73726c), warning text darker (#8a5c00), pressed Commissary sub-tab blue darker (#2a6fcf; dark #2f74cc), orange text in dark mode lighter (#f6b985).
+patch465 (live before 2026-12-18; copied from the live site): these boxes start minimized; opening one is remembered on this device as +id
+patch466 (live before 2026-12-18; copied from the live site): Z-reading: the end-of-day reading of one branch for one day (receipt numbers used, sales, discounts, VAT, voids and refunds,
+patch467 (live before 2026-12-18; copied from the live site): c2corder: Commissary Orders › commissary to commissary (patch399)
+patch468 (live before 2026-12-18; copied from the live site): sidebar sub-menu: a module with more than one screen lists its screens in a box to the right of its menu box
+patch469 (live before 2026-12-18; copied from the live site): what the sub-menu box lists. Online Order: its screens (Incoming orders, Take an online order; managers also QR codes and
+patch470 (live before 2026-12-18; copied from the live site): a branch's sales per day, right below the branch
+patch471 (2026-12-18): Design-system colours for readable text: grey tertiary text darker (#73726c), warning text darker (#8a5c00), pressed Commissary sub-tab blue darker (#2a6fcf; dark #2f74cc), orange text in dark mode lighter (#f6b985).
