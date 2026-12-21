@@ -458,4 +458,57 @@ patch468 (live before 2026-12-18; copied from the live site): sidebar sub-menu: 
 patch469 (live before 2026-12-18; copied from the live site): what the sub-menu box lists. Online Order: its screens (Incoming orders, Take an online order; managers also QR codes and
 patch470 (live before 2026-12-18; copied from the live site): a branch's sales per day, right below the branch
 patch471 (live 2026-12-18; copied from the live site): Reports gain an X-reading report (see app/patch471.txt).
-patch472 (2026-12-18): Design-system colours for readable text: grey tertiary text darker (#73726c), warning text darker (#8a5c00), pressed Commissary sub-tab blue darker (#2a6fcf; dark #2f74cc), orange text in dark mode lighter (#f6b985).
+patch472 (live 2026-12-18..21; copied from tuna-republik-pos-app): Reports has its own box below FB Loan
+patch473 (live 2026-12-18..21; copied from tuna-republik-pos-app): New branch order › Choose product lists every product: all Tuna (Commissary Stock-in › Tuna) then all Non-Tuna, in two
+patch474 (live 2026-12-18..21; copied from tuna-republik-pos-app): Reports lists its reports (Sales summary, X-reading, Z-reading … Data review for managers)
+patch475 (live 2026-12-18..21; copied from tuna-republik-pos-app): typed in, no longer kg ÷ 120 g); Tuna Panga and
+patch476 (live 2026-12-18..21; copied from tuna-republik-pos-app): Kinilaw, Tinola and Kebab pax + Sashimi kg; pax = the three added up); Tuna Panga and
+patch477 (live 2026-12-18..21; copied from tuna-republik-pos-app): Production per commissary › Tuna Portion › View details: the kilos used (and per box), then Kinilaw, Tinola and Kebab
+patch478 (live 2026-12-18..21; copied from tuna-republik-pos-app): Dynamite kg = that Balance (grams; null when the line has no Details). The list shows it in a Dynamite (kg) column next
+patch479 (live 2026-12-18..21; copied from tuna-republik-pos-app): New branch order › Tuna Portion: under the line, the commissary's Tuna Portion production on the Date needed, with
+patch480 (live 2026-12-18..21; copied from tuna-republik-pos-app): New branch order › Tuna Portion per pax is ordered per item: Kinilaw, Tinola, Kebab (pax) and Sashimi, Dynamite (kg).
+patch481 (live 2026-12-18..21; copied from tuna-republik-pos-app): no Dynamite box (BO_DGT still shows Dynamite on older lines)
+patch482 (live 2026-12-18..21; copied from tuna-republik-pos-app): item columns in Branch order/Stock out
+patch483 (live 2026-12-18..21; copied from tuna-republik-pos-app): item columns in Print/PDF
+patch484 (live 2026-12-18..21; copied from tuna-republik-pos-app): see app/patch484.txt
+patch485 (live 2026-12-18..21; copied from tuna-republik-pos-app): see app/patch485.txt
+patch486 (live 2026-12-18..21; copied from tuna-republik-pos-app): see app/patch486.txt
+patch487 (live 2026-12-18..21; copied from tuna-republik-pos-app): the details table, used by the pop-up and by the New branch order drop-down
+patch488 (live 2026-12-18..21; copied from tuna-republik-pos-app): New branch order has no Kinilaw, Tinola, Kebab and Sashimi boxes (one Qty in pax); older orders keep their breakdown
+patch489 (live 2026-12-18..21; copied from tuna-republik-pos-app): no Kinilaw, Tinola, Kebab and Sashimi columns in Branch order/Stock out (patch482 added them)
+patch490 (live 2026-12-18..21; copied from tuna-republik-pos-app): New Order = the Qty on this line
+patch491 (live 2026-12-18..21; copied from tuna-republik-pos-app): New Order boxes per item in View details (when there is production to show)
+patch492 (live 2026-12-18..21; copied from tuna-republik-pos-app): see app/patch492.txt
+patch493 (live 2026-12-18..21; copied from tuna-republik-pos-app): Cold Storage box = the Cold storage stock card, moved out of Commissary Stock-in
+patch494 (live 2026-12-18..21; copied from tuna-republik-pos-app): cold storages only, no Commissary stock
+patch495 (live 2026-12-18..21; copied from tuna-republik-pos-app): cold storages left out of Cold Storage › Cold Storage › Cold storage stock (and its Excel / PDF); still in the List, the Grand Total and Stock-in
+patch496 (live 2026-12-18..21; copied from tuna-republik-pos-app): Dashboard removed)
+patch497 (live 2026-12-18..21; copied from tuna-republik-pos-app): Cold Storage › Deliveries. Collection 'delivery', one record per item (like a cold storage stock in): kind CS2CS (cold storage
+patch498 (live 2026-12-18..21; copied from tuna-republik-pos-app): see app/patch498.txt
+patch499 (live 2026-12-18..21; copied from tuna-republik-pos-app): see app/patch499.txt
+patch500 (live 2026-12-18..21; copied from tuna-republik-pos-app): List of Cold Storage too)
+patch501 (live 2026-12-18..21; copied from tuna-republik-pos-app): List of Cold Storage card is on this screen (same people as its old tab)
+patch502 (live 2026-12-18..21; copied from tuna-republik-pos-app): boxes x kg per box
+patch503 (live 2026-12-18..21; copied from tuna-republik-pos-app): from a supplier = stock in
+patch504 (live 2026-12-18..21; copied from tuna-republik-pos-app): while editing, the delivery being edited counts as back at From
+patch505 (live 2026-12-18..21; copied from tuna-republik-pos-app): ob = boxes taken out, obg = their kg   // patch383: ib = No. of box recorded on stock-ins (box items: their own count)   // patch432: e = the record (
+patch506 (live 2026-12-18..21; copied from tuna-republik-pos-app): + suppliers   // patch381: a screen of the Commissary module
+patch507 (live 2026-12-18..21; copied from tuna-republik-pos-app): [grams, qty] of every item at one place (From; for a supplier delivery, the To cold storage), worked out once
+patch508 (live 2026-12-18..21; copied from tuna-republik-pos-app): most kg first; nothing on hand in red
+patch509 (live 2026-12-18..21; copied from tuna-republik-pos-app): 0 kg / 0 pcs items are locked
+patch510 (live 2026-12-18..21; copied from tuna-republik-pos-app): Deliveries list filters (Date from/to, Delivery, From, To, Items, Ref. · by); Export follows them
+patch511 (live 2026-12-18..21; copied from tuna-republik-pos-app): Deliveries list shows 5 deliveries, scroll for the rest
+patch512 (live 2026-12-18..21; copied from tuna-republik-pos-app): Consolidated Cold Storage stock
+patch513 (live 2026-12-18..21; copied from tuna-republik-pos-app): Cold Storage › Summary: Grand Total + Consolidated Cold Storage + Consolidated Commissary stock (Tuna)
+patch514 (live 2026-12-18..21; copied from tuna-republik-pos-app): Consolidated Commissary stock on top; Grand Total starts minimized
+patch515 (live 2026-12-18..21; copied from tuna-republik-pos-app): Cold Storage: smaller boxes for Branch Order/Stock out, Suppliers, Commissary Orders, List of Commissary
+patch516 (live 2026-12-18..21; copied from tuna-republik-pos-app): Branch Order/Stock out › Orders › Export: Excel (one row per product) and View PDF of the orders the Orders filters show
+patch517 (live 2026-12-18..21; copied from tuna-republik-pos-app): second row of Cold Storage screens
+patch518 (live 2026-12-18..21; copied from tuna-republik-pos-app): Cold storage box (All cold storage, or one), next to the Commissary box; only the cold storages of the commissary picked
+patch519 (live 2026-12-18..21; copied from tuna-republik-pos-app): no Commissary box; all commissaries (a one-commissary login still sees only its own)
+patch520 (live 2026-12-18..21; copied from tuna-republik-pos-app): Tuna Republik wordmark (transparent) beside the logo
+patch521 (live 2026-12-18..21; copied from tuna-republik-pos-app): new wordmark (TUNA REPUBLIK only, no tagline); TR_WORDMARK above is no longer used
+patch522 (live 2026-12-18..21; copied from tuna-republik-pos-app): tick one or more cold storages (none ticked = All cold storage)
+patch523 (live 2026-12-18..21; copied from tuna-republik-pos-app): comView = only the ticked commissaries
+patch524 (live 2026-12-18..21; copied from tuna-republik-pos-app): Commissary Productions with 2+ commissaries ticked shows only those (not while editing a run)
+patch525 (2026-12-21): Design-system colours for readable text: grey tertiary text darker (#73726c), warning text darker (#8a5c00), pressed Commissary sub-tab blue darker (#2a6fcf; dark #2f74cc), orange text in dark mode lighter (#f6b985).
