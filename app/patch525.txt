@@ -1,0 +1,25 @@
+@@TRP-FIND@@
+  --page:#ffffff; --surface:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+@@TRP-REPLACE@@
+  --page:#ffffff; --surface:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#73726c;
+@@TRP-END@@
+@@TRP-FIND@@
+  --good:#0a7a0a; --good-soft:rgba(10,122,10,.10); --warn:#9a6700; --warn-soft:rgba(250,178,25,.22);
+@@TRP-REPLACE@@
+  --good:#0a7a0a; --good-soft:rgba(10,122,10,.10); --warn:#8a5c00; --warn-soft:rgba(250,178,25,.22);
+@@TRP-END@@
+@@TRP-FIND@@
+  --sky:#e3f0fd; --sky-line:#a9cdf5; --sky-ink:#1d4f8a; --sky-on:#2a78d6; --peach:#fde6d2; --peach-line:#f5bf8f; --peach-ink:#8a4a12;
+@@TRP-REPLACE@@
+  --sky:#e3f0fd; --sky-line:#a9cdf5; --sky-ink:#1d4f8a; --sky-on:#2a6fcf; --peach:#fde6d2; --peach-line:#f5bf8f; --peach-ink:#8a4a12;
+@@TRP-END@@
+@@TRP-FIND@@
+  --m1:#5f9fe0; --m2:#6fbf88; --m3:#d9b24f; --m4:#a58ad8; --m5:#dc86a2; --m6:#58bdb8; --s1:#d95926; --s2:#3987e5; --s3:#199e70; --s4:#c98500; --wash:rgba(217,89,38,.14); --sky:rgba(57,135,229,.18); --sky-line:rgba(57,135,229,.5); --sky-ink:#a8cdf7; --sky-on:#3987e5; --peach:rgba(240,138,69,.18); --peach-line:rgba(240,138,69,.5); --peach-ink:#f6b985; color-scheme:dark}
+
+*{box-sizing:border-box}
+@@TRP-REPLACE@@
+  --m1:#5f9fe0; --m2:#6fbf88; --m3:#d9b24f; --m4:#a58ad8; --m5:#dc86a2; --m6:#58bdb8; --s1:#d95926; --s2:#3987e5; --s3:#199e70; --s4:#c98500; --wash:rgba(217,89,38,.14); --sky:rgba(57,135,229,.18); --sky-line:rgba(57,135,229,.5); --sky-ink:#a8cdf7; --sky-on:#3987e5; --peach:rgba(240,138,69,.18); --peach-line:rgba(240,138,69,.5); --peach-ink:#f6b985; color-scheme:dark;
+  --brand-text:#f6b985; --sky-on:#2f74cc}   /* patch525: design-system colours */
+
+*{box-sizing:border-box}
+@@TRP-END@@
