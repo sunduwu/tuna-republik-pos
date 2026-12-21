@@ -246,3 +246,4 @@
 2026-12-14  prod-p426  dpl_xoraNQo2f61sQQTXpfJzKdgqUdP4  patch426: Grand Total On hand per commissary: click an item to view its details; deploy dpl_xoraNQo2f61sQQTXpfJzKdgqUdP4
 2026-12-14  prod-p427  dpl_7qboNyaRWnq54JxNx4KRcg4drXSs  patch427: per-commissary, commissary stock and cold storage tables open Item details; deploy dpl_7qboNyaRWnq54JxNx4KRcg4drXSs
 2026-12-14  prod-p428  dpl_DUsPp5bmQYCD76oZZzzK4HPPkqyy  patch428: Item details per box and kg + Export Excel/PDF; deploy dpl_DUsPp5bmQYCD76oZZzzK4HPPkqyy
+2026-12-21  prod-p525  dpl_6r6BMZMDYiSNXo5FFPiGLpsPTwFt  patch472-524 synced from tuna-republik-pos-app + patch525 design colours; first release on tuna-republik-pos-zeta.vercel.app (TeamBora project tuna-republik-pos, auto-deploys main)

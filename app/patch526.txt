@@ -1,0 +1,5 @@
+@@TRP-FIND@@
+const QR_SITE = 'https://tuna-republik-pos-app.vercel.app';
+@@TRP-REPLACE@@
+const QR_SITE = 'https://tuna-republik-pos-zeta.vercel.app';   // patch526: QR ordering links go to the zeta site
+@@TRP-END@@

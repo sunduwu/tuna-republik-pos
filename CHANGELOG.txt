@@ -512,3 +512,4 @@ patch522 (live 2026-12-18..21; copied from tuna-republik-pos-app): tick one or m
 patch523 (live 2026-12-18..21; copied from tuna-republik-pos-app): comView = only the ticked commissaries
 patch524 (live 2026-12-18..21; copied from tuna-republik-pos-app): Commissary Productions with 2+ commissaries ticked shows only those (not while editing a run)
 patch525 (2026-12-21): Design-system colours for readable text: grey tertiary text darker (#73726c), warning text darker (#8a5c00), pressed Commissary sub-tab blue darker (#2a6fcf; dark #2f74cc), orange text in dark mode lighter (#f6b985).
+patch526 (2026-12-21): QR ordering links (table QR codes) point to https://tuna-republik-pos-zeta.vercel.app instead of tuna-republik-pos-app.
